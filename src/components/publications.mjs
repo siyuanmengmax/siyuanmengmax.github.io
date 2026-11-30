@@ -1,7 +1,7 @@
 import { esc, external, repositoryLink, route } from "./shared.mjs";
 
 const minorTitleWords = new Set(
-  "a an and as at but by for from in into nor of on onto or per so than the to via with yet".split(" "),
+  "a an and as at but by for from in into nor of on onto or per so than the to via with without yet".split(" "),
 );
 
 export function titleCase(title) {
