@@ -16,6 +16,7 @@
     "/projects/traffic_conflict_analysis/",
     "/projects/ev_charging/",
     "/projects/camera_lidar_calibration/",
+    "/news/announcement_15/",
     "/news/announcement_13/",
     "/news/announcement_12/",
     "/news/announcement_11/",
@@ -46,6 +47,7 @@
     "/zh/projects/traffic_conflict_analysis/",
     "/zh/projects/ev_charging/",
     "/zh/projects/camera_lidar_calibration/",
+    "/zh/news/announcement_15/",
     "/zh/news/announcement_13/",
     "/zh/news/announcement_12/",
     "/zh/news/announcement_11/",
@@ -70,8 +72,8 @@
     "/assets/portfolio/research-demo.js": "/assets/portfolio/research-demo.fd456943e9f5.js"
   },
   "counts": {
-    "publications": 18,
+    "publications": 19,
     "projects": 9,
-    "news": 14
+    "news": 15
   }
 }
